@@ -1,0 +1,9 @@
+body{font:17px/1.6 "Albert Sans",system-ui,sans-serif;max-width:40rem;margin:0 auto;padding:2.5rem 1.2rem 4rem;background:#F7F4EC;color:#14261F}
+h1{font-size:2rem;line-height:1.2;margin:.2em 0 .4em}h2{font-size:1.25rem;margin-top:2em}
+a{color:#14261F;text-decoration-color:#D2B56A;text-decoration-thickness:2px;text-underline-offset:3px}
+.mark{display:inline-block;width:44px;height:44px;border-radius:12px;background:#14261F;position:relative;vertical-align:middle}
+.mark:before{content:"";position:absolute;inset:9px;border:3px solid #D2B56A;border-radius:50%}
+.mark:after{content:"";position:absolute;left:6px;right:6px;top:20px;height:4px;background:#D2B56A;border-radius:2px}
+.tag{color:#7A6730;margin-top:0}.btn{display:inline-block;background:#14261F;color:#F7F4EC;padding:.8em 1.3em;border-radius:12px;text-decoration:none;font-weight:600;min-height:48px;box-sizing:border-box}
+.small{font-size:.9rem;color:#3D4A44}nav a{margin-right:1.2em;display:inline-block;padding:.5em 0}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #D8D2C2;padding:.5em;text-align:left;vertical-align:top}
+@media (prefers-color-scheme:dark){body{background:#0E1A15;color:#EDE8DA}a{color:#EDE8DA}.btn{background:#D2B56A;color:#14261F}.small{color:#B8C2BC}.tag{color:#D2B56A}td,th{border-color:#2A3A33}}
